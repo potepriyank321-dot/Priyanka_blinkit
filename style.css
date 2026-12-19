@@ -1,0 +1,299 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: sans-serif;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+header{
+    position: sticky ;
+    z-index: 1000;
+    top: 0;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    background-color: #fff;
+    border-top : 1px solid #ccc;
+    border-bottom: 1px solid #ccc;
+}
+
+.headerLeft{
+    display: flex;
+    align-items: center;
+}
+
+.Logo{
+    padding: 25px 30px;
+    border-right: 1px solid #ccc;
+}
+
+.headerAddress{
+    padding: 20px 30px;
+}
+
+.headerAddress h3{
+    font-size: 18px;
+    margin-bottom: 10PX;
+}
+
+.headerAddress p{
+    font-size: 14px;
+}
+
+.serchBox{
+    flex-grow: 1;
+    background-color: #f8f8f8;
+    display: flex;
+    border-radius:15px ;
+    border: 1px solid #f4f4f4;
+}
+
+.serchBox input{
+    flex-grow: 1;
+    border: none;
+    background-color: transparent;
+}
+
+.serchBox button{
+    background-color: transparent;
+    border: none;
+    padding:15px ;
+}
+
+.serchBox input:focus{
+    outline: none;
+}
+
+.headerBtn{
+    display: flex;
+    gap: 40px;
+    margin-right: 40px;
+}
+
+.headerBtn button{
+    font-size: 16px;
+    padding: 15px;
+    background-color: transparent;
+    border: none;
+}
+
+.headerBtn button:last-child{
+    color:white;
+    border-radius: 5px;
+    font-weight: bold;
+    background-color:rgb(12, 131, 31) ;
+}
+
+.bannerSection{
+    margin: 0px auto;
+    max-width :1280px; 
+}
+
+.bannerSection img{
+    width: 100%;
+}
+
+.OrderBanner{
+    display: flex;
+    max-width: 1280px;
+    margin: auto;
+}
+
+.OrderBannerItems{
+    flex-basis:27%;
+    margin: 1%;
+}
+
+.OrderBannerItems img{
+    width: 100%;
+}
+
+.categorySection{
+    max-width: 1280px;
+    flex-wrap: wrap;
+    display: flex;
+    margin: auto;
+}
+
+.categoryItems{
+    flex-basis: 10%;
+}
+
+.categoryItems img{
+    width: 100%;
+}
+
+.productSection{
+    max-width: 1280px;
+    margin: auto;
+    padding: 30px 0px 0px 0px;
+}
+
+.headingRow{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.headingRow h2{
+    font-size: 22px;
+}
+
+.headingRow a{
+    color: #328839;
+    font-size: 18px;
+}
+
+.productRow{
+    width: 100%;
+    margin: 30px 0px 0px 0px;
+    display: flex;
+    
+    gap: 2%;
+}
+
+.productItems{
+    flex-basis: 15%;
+    border-radius:15px ;
+    box-shadow: 0px 0px 10px 2px #ccc;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+}
+
+.productImg { 
+    position: relative; 
+    width: 200px; 
+    height: 200px;
+ } 
+
+ .productImg img { 
+    width: 100%; 
+    height: 100%; 
+    object-fit: cover; 
+} 
+
+.productImg p { 
+    background-color:#f8f8f8 ;
+    position: absolute; 
+    display: flex;
+    justify-content: center;
+    width: 60px;
+    
+    bottom: 10px; 
+    font-size:12px ;
+    left: 10px; 
+    background-color: white; 
+    padding: 5px 8px; 
+    align-items: center;
+}
+.productImg p img { 
+    width: 15px; 
+    height: 15px; 
+    object-fit: contain; 
+}
+
+.productContent{
+    padding-top: 0px;
+}
+
+.productContent h3{
+    margin-bottom: 15px;
+    font-size:14px ;
+     margin: 10px 15px;
+}
+
+.productContent p{
+    font-size: 14px;
+    color: #888080;
+     margin: 10px 15px;
+}
+
+
+.btn-price-outer{
+    display: flex;
+    justify-content:space-between ;
+    margin-top:15px;
+    margin-bottom:10px ;
+    margin: 10px 15px;
+    align-items: center;
+}
+
+.btn-price-outer button{
+    border:1px solid #328839 ;
+    background-color: #f7fff9 ;
+    border-radius: 10px;
+    padding: 5px 15px;
+}
+
+.footer{
+    padding: 40px 0px 0px 0px;
+
+}
+
+.footer-mid{
+    max-width: 1280px;
+    margin: auto;
+}
+
+.footer-mid-row1{
+    width: 100%;
+    display: flex;
+    gap: 40px;
+}
+
+.footer-mid-row1-left{
+    flex-basis: 30%;
+
+}
+
+.footer-mid-row1-left h3{
+    margin-bottom: 20px;     
+}
+
+.useFulLinks{
+    display: flex;
+}
+
+.useFulLinks ul{
+    flex-basis: 33%;
+    list-style: none;
+}
+
+.useFulLinks ul li a{
+    font-size: 14px;
+    display: block;
+    color: rgb(102, 102, 102);
+    margin-bottom: 10px;
+}
+
+.footer-mid-row1-right{
+    flex-basis: 70%;
+}
+
+.CategoriesHedingrow{
+    display: flex;
+    margin-bottom: 20px;
+    gap: 15px;
+    align-items: center;
+}
+
+.FooterLinks_Links{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 30px;
+    list-style: none;
+    margin-top: 40px;
+}
+
+.FooterLinks_Links li{
+    flex-basis: 30%;
+    list-style: none;
+}
+
+.FooterLinks_Links li a{
+    font-size: 14px;
+    display: block;
+    color: rgb(102, 102, 102);
+    margin-bottom: 10px;
+}
